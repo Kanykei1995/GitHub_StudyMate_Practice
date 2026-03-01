@@ -1,0 +1,29 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Maven
+target/
+
+# IntelliJ Idea files
+.idea/
+*.iml
+
+# Logs
+logs/
+*.log
+
+# System files
+.DS_Store
+
+# Java
+*.class
+
+# Environment files
+.env
+
+# Screenshots
+screenshots/
+
+# Temporary files
+tmp/
