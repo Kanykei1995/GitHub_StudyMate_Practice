@@ -11,6 +11,8 @@ public class ConfigurationReader {
         File file = new File("src/test/resources/configurations.properties");
         Properties properties = new Properties();
 
+        System.out.println("Hello here!!!!!!");
+
         try {
             properties.load(new FileInputStream(file));
         } catch (IOException e){
