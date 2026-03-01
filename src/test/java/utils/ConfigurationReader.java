@@ -19,4 +19,8 @@ public class ConfigurationReader {
         }
         return properties.getProperty(key);
     }
+
+    public void hello() {
+        System.out.println("Hello!!!");
+    }
 }
