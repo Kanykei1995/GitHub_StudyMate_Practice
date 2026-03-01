@@ -11,7 +11,8 @@ public class ConfigurationReader {
         File file = new File("src/test/resources/configurations.properties");
         Properties properties = new Properties();
 
-        System.out.println("Hello here!!!!!!");
+        System.out.println("Hello here!!!!!! I am going for a vacation!!!");
+        System.out.println("For a few months");
 
         try {
             properties.load(new FileInputStream(file));
